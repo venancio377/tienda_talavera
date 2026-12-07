@@ -80,12 +80,6 @@ Capturas tomadas en el celular con la app corriendo:
 
 Cada ronda sigue el ciclo del manual: primero la prueba falla en rojo porque el código todavía no existe, luego se escribe lo mínimo para que pase en verde y al final se ordena sin romper nada.
 
-### Ronda 1. Preparar el proyecto
-
-**Código:** `pubspec.yaml`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
 ### Ronda 2. Dinero y producto
 
 **Código:** `lib/dominio/dinero.dart`, `lib/dominio/producto.dart`
@@ -103,24 +97,6 @@ flutter test test/dominio_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 2 en verde](capturas/fases/fase_02_verde.png)
-
-### Ronda 3. Excepciones y carrito
-
-**Código:** `lib/dominio/excepciones.dart`, `lib/dominio/carrito.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 4. Validaciones, dirección y usuario
-
-**Código:** `lib/dominio/validadores.dart`, `lib/dominio/direccion.dart`, `lib/dominio/usuario.dart`, `lib/dominio/orden.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 5. La tarjeta: Luhn, marcas y PCI
-
-**Código:** `lib/dominio/tarjeta.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Ronda 6. Contratos, pasarela e idempotencia
 
@@ -140,18 +116,6 @@ flutter test test/servicios_test.dart
 
 ![Fase 6 en verde](capturas/fases/fase_06_verde.png)
 
-### Ronda 7. El checkout y la revalidación de precios
-
-**Código:** `lib/dominio/servicio_checkout.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 8. Cuentas y perfil de usuario
-
-**Código:** `lib/dominio/bloqueo_intentos.dart`, `lib/datos/auth_simulada.dart`, `lib/datos/almacenes.dart`, `lib/datos/catalogo_memoria.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
 ### Ronda 9. ViewModels
 
 **Código:** `lib/presentacion/vm/catalogo_vm.dart`, `lib/presentacion/vm/carrito_vm.dart`, `lib/presentacion/vm/sesion_vm.dart`, `lib/presentacion/vm/checkout_vm.dart`, `lib/dependencias.dart`
@@ -169,18 +133,6 @@ flutter test test/viewmodels_test.dart
 🟢 **Verde** (con el código de la ronda la prueba pasa)
 
 ![Fase 9 en verde](capturas/fases/fase_09_verde.png)
-
-### Ronda 10. Las pantallas
-
-**Código:** `lib/main.dart`, `lib/presentacion/pantallas/pantalla_catalogo.dart`, `lib/presentacion/pantallas/pantalla_detalle.dart`, `lib/presentacion/pantallas/pantalla_carrito.dart`, `lib/presentacion/pantallas/pantalla_checkout.dart`, `lib/presentacion/pantallas/pantalla_perfil.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
-
-### Ronda 11. "Ver en tu espacio" con realidad aumentada
-
-**Código:** `lib/presentacion/pantallas/pantalla_ver_en_tu_espacio.dart`
-
-Esta ronda no trae archivo de pruebas propio; se checa que todo siga en verde con `flutter test`.
 
 ### Suite completa en verde
 
